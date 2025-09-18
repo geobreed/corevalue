@@ -1,0 +1,193 @@
+{
+  "main": {
+    "id": "16fa6917008e47a2",
+    "type": "split",
+    "children": [
+      {
+        "id": "643d057fb46f24d6",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "8b6555d850cdb465",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "dfff4a709491acca",
+    "type": "split",
+    "children": [
+      {
+        "id": "44ce8d48c78f9871",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2ea8ac0e00329bac",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "f25ed518ca24a765",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "dd9f84cf329331c4",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "d1ec0cd0bc35e65d",
+    "type": "split",
+    "children": [
+      {
+        "id": "ca3de1ca181ed8e9",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "47449d82d8d19f3a",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "825328be43e0f4f3",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "a75fbd08a5d4c560",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "9b346f39ce4b46f9",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false
+    }
+  },
+  "active": "8b6555d850cdb465",
+  "lastOpenFiles": [
+    "1d2b2. Tambah Keahlian Diri.md",
+    "1d2b1. Tambah Pengetahuan Diri.md",
+    "1c1a1. Penghasilan dengan Kerja.md",
+    "1e2b. Cara： Menimbang Ulang Lazim.md",
+    "1e2a. Cara： Menetapkan Salah.md",
+    "1d4d. Diri Buta Lawan Buta.md",
+    "1d4c. Diri Buta Lawan Tahu.md",
+    "1d4b. Diri Tahu Lawan Buta.md",
+    "1d4a. Diri Tahu Lawan Tahu.md",
+    "1d3b. Bahaya Hilang Arah.md",
+    "1d3a. Value Diri dari Eksternal.md",
+    "1d2c. Melakukan Transaksi Lazim.md",
+    "1d2b. Menambah Fungsi Diri.md",
+    "1d2a. Membawa Value.md",
+    "1d1a. Transaksi Contoh.md",
+    "1c3c. Tidak Mampu dan Tidak Bersedia.md",
+    "1c3b. Tanpa Pengetahuan.md",
+    "1c3a. Kehendak Terhubung.md",
+    "1c2c. Mampu dan Bersedia.md",
+    "1c2b. Pengetahuan Transaksi.md",
+    "1c2a. Kehendak Bebas Partisipan.md",
+    "1c1b. Janggal： Pertukaran Timpang.md",
+    "1c1a. Wajar： Pertukaran Setara.md",
+    "1b3b. Penilaian Keputusan Sadar.md",
+    "1b3a. Penilaian Bawah Sadar.md",
+    "1b1b. Kelaziman Bentuk.md"
+  ]
+}
