@@ -1,20 +1,67 @@
 {
   "main": {
-    "id": "bffcdb3b1e887f70",
+    "id": "960362f846cbeed8",
     "type": "split",
     "children": [
       {
-        "id": "90546cca2794e680",
+        "id": "4895b4595cc221e1",
         "type": "tabs",
         "children": [
           {
-            "id": "0dd8224fae703eed",
+            "id": "a0b8e647b13a3adb",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "post/0.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "0"
+            }
+          }
+        ]
+      },
+      {
+        "id": "d00dbdb2a6c94d64",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b3b0383cf47f893e",
+            "type": "leaf",
+            "state": {
+              "type": "localgraph",
+              "state": {
+                "file": "post/0.md",
+                "options": {
+                  "collapse-filter": false,
+                  "search": "",
+                  "localJumps": 5,
+                  "localBacklinks": true,
+                  "localForelinks": true,
+                  "localInterlinks": false,
+                  "showTags": false,
+                  "showAttachments": false,
+                  "hideUnresolved": false,
+                  "collapse-color-groups": true,
+                  "colorGroups": [],
+                  "collapse-display": false,
+                  "showArrow": true,
+                  "textFadeMultiplier": 0,
+                  "nodeSizeMultiplier": 1,
+                  "lineSizeMultiplier": 5,
+                  "collapse-forces": false,
+                  "centerStrength": 0.518713248970312,
+                  "repelStrength": 10.6332236842105,
+                  "linkStrength": 1,
+                  "linkDistance": 30,
+                  "scale": 3.17368442117469,
+                  "close": true
+                }
+              },
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
             }
           }
         ]
@@ -23,24 +70,24 @@
     "direction": "vertical"
   },
   "left": {
-    "id": "158a3a4c17440f85",
+    "id": "09be6fdcad5b69c3",
     "type": "mobile-drawer",
     "children": [
       {
-        "id": "b5f7b5a19772768b",
+        "id": "d3384ed44999a93f",
         "type": "leaf",
         "state": {
           "type": "file-explorer",
           "state": {
             "sortOrder": "alphabetical",
-            "autoReveal": false
+            "autoReveal": true
           },
           "icon": "lucide-folder-closed",
           "title": "Files"
         }
       },
       {
-        "id": "081d85c3a208b65a",
+        "id": "91b0b8a842d01017",
         "type": "leaf",
         "state": {
           "type": "search",
@@ -57,7 +104,7 @@
         }
       },
       {
-        "id": "e89fd110e9eec235",
+        "id": "c2fb3bc781b9dd6a",
         "type": "leaf",
         "state": {
           "type": "tag",
@@ -72,7 +119,7 @@
         }
       },
       {
-        "id": "89cfbe3ebf83dc6e",
+        "id": "7ffce30dd7653062",
         "type": "leaf",
         "state": {
           "type": "bookmarks",
@@ -85,15 +132,16 @@
     "currentTab": 0
   },
   "right": {
-    "id": "6db128d07eacbe55",
+    "id": "3fb1d8440c0c21bc",
     "type": "mobile-drawer",
     "children": [
       {
-        "id": "9d9918370a5f891a",
+        "id": "02b0d06652cbb090",
         "type": "leaf",
         "state": {
           "type": "backlink",
           "state": {
+            "file": "post/0.md",
             "collapseAll": false,
             "extraContext": false,
             "sortOrder": "alphabetical",
@@ -107,7 +155,7 @@
         }
       },
       {
-        "id": "200ffc8087a72669",
+        "id": "64a72035402bf1c9",
         "type": "leaf",
         "state": {
           "type": "outgoing-link",
@@ -120,7 +168,7 @@
         }
       },
       {
-        "id": "c9782a668c3ad491",
+        "id": "45d26166d88bcb22",
         "type": "leaf",
         "state": {
           "type": "outline",
@@ -147,6 +195,40 @@
       "bases:Create new base": false
     }
   },
-  "active": "0dd8224fae703eed",
-  "lastOpenFiles": []
+  "active": "a0b8e647b13a3adb",
+  "lastOpenFiles": [
+    "post/1. Arti Value.md",
+    "post/0.md",
+    "1. Value Fokus.md",
+    "post",
+    "1c1a1. Penghasilan dengan Kerja.md",
+    "1e2b. Cara： Menimbang Ulang Lazim.md",
+    "1b3a. Penilaian Bawah Sadar.md",
+    "1d3a. Value Diri dari Eksternal.md",
+    "1b2. Value Diri dari Internal.md",
+    "1e2. Tujuan Post： Mengubah Kelaziman.md",
+    "1c2c. Mampu dan Bersedia.md",
+    "1b1b. Kelaziman Bentuk.md",
+    "1b3. Keputusan Internal Bukti Value.md",
+    "1b. Penilaian Internal.md",
+    "1c3. Pondasi Transaksi Janggal.md",
+    "1d4d. Diri Buta Lawan Buta.md",
+    "1d4a. Diri Tahu Lawan Tahu.md",
+    "1d1a. Transaksi Contoh.md",
+    "1d1. Barter.md",
+    "1c2b. Pengetahuan Transaksi.md",
+    "1c1. Hasil Transaksi.md",
+    "1c2a. Kehendak Bebas Partisipan.md",
+    "1e2a. Cara： Menetapkan Salah.md",
+    "1e1. The Golden Rule： Lain Sama Diri.md",
+    "1d2b1. Tambah Pengetahuan Diri.md",
+    "1c3a. Kehendak Terhubung.md",
+    "1b1a. Ingin Naikkan Value.md",
+    "LICENSE",
+    "z",
+    "template",
+    "post",
+    "zettel",
+    "README"
+  ]
 }
