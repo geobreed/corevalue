@@ -13,27 +13,28 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "post/0.md",
+                "file": "0. Nilai Inti.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "0"
-            }
+              "title": "0. Nilai Inti"
+            },
+            "group": "5b7c8c5634e6db9e"
           }
         ]
       },
       {
-        "id": "d00dbdb2a6c94d64",
+        "id": "feb15ebc6d10f8b4",
         "type": "tabs",
         "children": [
           {
-            "id": "b3b0383cf47f893e",
+            "id": "0272d08841fbed02",
             "type": "leaf",
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "post/0.md",
+                "file": "0. Nilai Inti.md",
                 "options": {
                   "collapse-filter": false,
                   "search": "",
@@ -48,21 +49,22 @@
                   "colorGroups": [],
                   "collapse-display": false,
                   "showArrow": true,
-                  "textFadeMultiplier": 0,
-                  "nodeSizeMultiplier": 1,
+                  "textFadeMultiplier": -1.8,
+                  "nodeSizeMultiplier": 1.80210526315789,
                   "lineSizeMultiplier": 5,
                   "collapse-forces": false,
-                  "centerStrength": 0.518713248970312,
-                  "repelStrength": 10.6332236842105,
-                  "linkStrength": 1,
+                  "centerStrength": 0,
+                  "repelStrength": 0,
+                  "linkStrength": 0,
                   "linkDistance": 30,
-                  "scale": 3.17368442117469,
+                  "scale": 2.093758051242589,
                   "close": true
                 }
               },
               "icon": "lucide-git-fork",
               "title": "Graph view"
-            }
+            },
+            "group": "5b7c8c5634e6db9e"
           }
         ]
       }
@@ -195,40 +197,35 @@
       "bases:Create new base": false
     }
   },
-  "active": "a0b8e647b13a3adb",
+  "active": "0272d08841fbed02",
   "lastOpenFiles": [
-    "post/1. Arti Value.md",
-    "post/0.md",
+    "1e2. Tujuan Post： Mengubah Kelaziman.md",
+    "1d2a. Membawa Value.md",
+    "1b1a. Ingin Naikkan Value.md",
     "1. Value Fokus.md",
-    "post",
+    "1c. Transaksi Wajar Janggal.md",
+    "1b3a. Penilaian Bawah Sadar.md",
+    "1d2. Cara Menghasilkan Value.md",
+    "1c2. Pondasi Transaksi Wajar.md",
+    "1c3b. Tanpa Pengetahuan.md",
+    "1d4a. Diri Tahu Lawan Tahu.md",
+    "1c1b. Janggal： Pertukaran Timpang.md",
     "1c1a1. Penghasilan dengan Kerja.md",
     "1e2b. Cara： Menimbang Ulang Lazim.md",
-    "1b3a. Penilaian Bawah Sadar.md",
-    "1d3a. Value Diri dari Eksternal.md",
-    "1b2. Value Diri dari Internal.md",
-    "1e2. Tujuan Post： Mengubah Kelaziman.md",
-    "1c2c. Mampu dan Bersedia.md",
+    "1a. Definisi Kamus.md",
+    "1d4c. Diri Buta Lawan Tahu.md",
+    "1d4. Tingkat Pemahaman Value.md",
+    "1d2c. Melakukan Transaksi Lazim.md",
     "1b1b. Kelaziman Bentuk.md",
-    "1b3. Keputusan Internal Bukti Value.md",
-    "1b. Penilaian Internal.md",
-    "1c3. Pondasi Transaksi Janggal.md",
+    "1d3b. Bahaya Hilang Arah.md",
+    "0. Nilai Inti.md",
     "1d4d. Diri Buta Lawan Buta.md",
-    "1d4a. Diri Tahu Lawan Tahu.md",
-    "1d1a. Transaksi Contoh.md",
-    "1d1. Barter.md",
-    "1c2b. Pengetahuan Transaksi.md",
-    "1c1. Hasil Transaksi.md",
-    "1c2a. Kehendak Bebas Partisipan.md",
-    "1e2a. Cara： Menetapkan Salah.md",
+    "1b3b. Penilaian Keputusan Sadar.md",
+    "1b2. Value Diri dari Internal.md",
+    "1d. Penafsiran Berbeda.md",
+    "1d4b. Diri Tahu Lawan Buta.md",
     "1e1. The Golden Rule： Lain Sama Diri.md",
-    "1d2b1. Tambah Pengetahuan Diri.md",
-    "1c3a. Kehendak Terhubung.md",
-    "1b1a. Ingin Naikkan Value.md",
     "LICENSE",
-    "z",
-    "template",
-    "post",
-    "zettel",
-    "README"
+    "template"
   ]
 }
