@@ -11,11 +11,60 @@
             "id": "0dd8224fae703eed",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "0. Nilai Inti.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
-            }
+              "title": "0. Nilai Inti"
+            },
+            "group": "5b7c8c5634e6db9e"
+          }
+        ]
+      },
+      {
+        "id": "feb15ebc6d10f8b4",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0272d08841fbed02",
+            "type": "leaf",
+            "state": {
+              "type": "localgraph",
+              "state": {
+                "file": "0. Nilai Inti.md",
+                "options": {
+                  "collapse-filter": false,
+                  "search": "",
+                  "localJumps": 5,
+                  "localBacklinks": true,
+                  "localForelinks": true,
+                  "localInterlinks": false,
+                  "showTags": false,
+                  "showAttachments": false,
+                  "hideUnresolved": false,
+                  "collapse-color-groups": true,
+                  "colorGroups": [],
+                  "collapse-display": false,
+                  "showArrow": true,
+                  "textFadeMultiplier": -1.8,
+                  "nodeSizeMultiplier": 1.80210526315789,
+                  "lineSizeMultiplier": 5,
+                  "collapse-forces": false,
+                  "centerStrength": 0,
+                  "repelStrength": 0,
+                  "linkStrength": 0,
+                  "linkDistance": 30,
+                  "scale": 2.093758051242589,
+                  "close": true
+                }
+              },
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            },
+            "group": "5b7c8c5634e6db9e"
           }
         ]
       }
@@ -147,6 +196,35 @@
       "bases:Create new base": false
     }
   },
-  "active": "0dd8224fae703eed",
-  "lastOpenFiles": []
+  "active": "0272d08841fbed02",
+  "lastOpenFiles": [
+    "1e2. Tujuan Post： Mengubah Kelaziman.md",
+    "1d2a. Membawa Value.md",
+    "1b1a. Ingin Naikkan Value.md",
+    "1. Value Fokus.md",
+    "1c. Transaksi Wajar Janggal.md",
+    "1b3a. Penilaian Bawah Sadar.md",
+    "1d2. Cara Menghasilkan Value.md",
+    "1c2. Pondasi Transaksi Wajar.md",
+    "1c3b. Tanpa Pengetahuan.md",
+    "1d4a. Diri Tahu Lawan Tahu.md",
+    "1c1b. Janggal： Pertukaran Timpang.md",
+    "1c1a1. Penghasilan dengan Kerja.md",
+    "1e2b. Cara： Menimbang Ulang Lazim.md",
+    "1a. Definisi Kamus.md",
+    "1d4c. Diri Buta Lawan Tahu.md",
+    "1d4. Tingkat Pemahaman Value.md",
+    "1d2c. Melakukan Transaksi Lazim.md",
+    "1b1b. Kelaziman Bentuk.md",
+    "1d3b. Bahaya Hilang Arah.md",
+    "0. Nilai Inti.md",
+    "1d4d. Diri Buta Lawan Buta.md",
+    "1b3b. Penilaian Keputusan Sadar.md",
+    "1b2. Value Diri dari Internal.md",
+    "1d. Penafsiran Berbeda.md",
+    "1d4b. Diri Tahu Lawan Buta.md",
+    "1e1. The Golden Rule： Lain Sama Diri.md",
+    "LICENSE",
+    "template"
+  ]
 }
